@@ -1,14 +1,14 @@
 <h1 align="center">Hi 👋, I'm Ashrin M S</h1>
 
 <h3 align="center">
-Information Science Engineering Student | Python Developer
+Information Science & Engineering Student | Python Developer
 </h3>
 
 ---
 
 ## 🚀 About Me
 
-- 🎓 Information Science Engineering Student
+- 🎓 Information Science & Engineering Student
 - 🐍 Learning Python
 - 💻 HTML, CSS
 - 📚 Data Structures & Algorithms
